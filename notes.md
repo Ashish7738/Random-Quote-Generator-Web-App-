@@ -5,3 +5,4 @@ Small improvement
 Minor polish
 Add comment
 Add example
+Clarify naming
