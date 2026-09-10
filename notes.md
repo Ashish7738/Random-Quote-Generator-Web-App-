@@ -8,3 +8,4 @@ Add example
 Clarify naming
 Idea: caching layer
 Try alternative approach
+Check documentation
