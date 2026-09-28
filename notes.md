@@ -5,3 +5,4 @@ Consider edge cases
 Try alternative approach
 Add comment
 Testing needed
+Check documentation
