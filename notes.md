@@ -7,3 +7,4 @@ Add comment
 Testing needed
 Check documentation
 Small improvement
+Add example
